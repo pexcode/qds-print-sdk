@@ -1,6 +1,6 @@
 {
   "name": "@pexcode/qds-print-sdk",
-  "version": "4.6.5",
+  "version": "4.7.5",
   "description": "SDK for printing shipping labels with QR codes , This is a TypeScript library published under an pexcode to help users and developers to use quickdeliverysystem print.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",

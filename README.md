@@ -74,14 +74,14 @@ await label.print(data);
 ```ts
 const data: PrintData = {
   id: "123456",
-  uuid: "abcd-efgh",
+  publicTrackingId: "abcd-efgh",
   recipientName: "John Doe",
   recipientAddress: "123 Main St",
   recipientCity: "Riyadh",       // optional — LABEL_100x150
   senderName: "Jane Smith",
   senderAddress: "45 Rue de Lyon",
   createdAt: new Date().toISOString(),
-  shippingInfo: {
+  processingCenterInfo: {
     name: "QDS Warehouse",
     address: "456 Route de Lille",
     id: "WH-001",

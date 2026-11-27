@@ -11,7 +11,7 @@ export * from "./print-service";
 export type { PaperType } from "./types/print";
 export { PAPER_SERVICE_MAP } from "./types/print";
 
-export type ShippingInfo = {
+export type ProcessingCenterInfo = {
   name: string;
   address: string;
   id: string;
@@ -19,14 +19,14 @@ export type ShippingInfo = {
 
 export type PrintData = {
   id: string;
-  uuid: string;
+  publicTrackingId: string;
   recipientName: string;
   recipientAddress: string;
   recipientCity?: string;
   senderName: string;
   senderAddress?: string;
   createdAt: string;
-  shippingInfo: ShippingInfo;
+  processingCenterInfo: ProcessingCenterInfo;
   companyLogoUrl?: string;
 };
 
@@ -144,15 +144,15 @@ export default class QDSPrint {
   private toLabel(data: PrintData): ShippingLabel {
     return {
       id: data.id,
-      uuid: data.uuid,
+      publicTrackingId: data.publicTrackingId,
       recipientName: data.recipientName,
       recipientAddress: data.recipientAddress,
       recipientCity: data.recipientCity,
       senderName: data.senderName,
       senderAddress: data.senderAddress,
-      shippingName: data.shippingInfo.name,
-      shippingAddress: data.shippingInfo.address,
-      shippingId: data.shippingInfo.id,
+      shippingName: data.processingCenterInfo.name,
+      shippingAddress: data.processingCenterInfo.address,
+      shippingId: data.processingCenterInfo.id,
       companyLogoUrl: data.companyLogoUrl,
       qrData: data.id,
       createdAtText: this.formatCreatedAt(data.createdAt),

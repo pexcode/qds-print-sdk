@@ -1,7 +1,7 @@
 /** Normalized label data used by all print layouts. */
 export interface ShippingLabel {
   id: string;
-  uuid?: string;
+  publicTrackingId?: string;
   recipientName: string;
   recipientAddress: string;
   recipientCity?: string;

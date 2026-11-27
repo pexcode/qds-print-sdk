@@ -175,7 +175,7 @@ async function buildLabelBody(label: ShippingLabel): Promise<string> {
             <span class="corner br"></span>
             <div class="name">${escapeHtml(label.recipientName)}</div>
             <div class="line">${escapeHtml(label.recipientAddress)}</div>
-            <div class="line">ID: ${escapeHtml(label.uuid)}</div>
+            <div class="line">ID: ${escapeHtml(label.publicTrackingId ?? '')}</div>
           </div>
         </div>
         

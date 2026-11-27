@@ -65,7 +65,7 @@ const LABEL_STYLES = `
 `;
 
 async function buildBody(label: ShippingLabel): Promise<string> {
-  const barcodeValue = label.id || label.uuid || "";
+  const barcodeValue = label.id || label.publicTrackingId || "";
   const qrContent = label.qrData ?? label.id;
 
   const [barcodeDataUrl, qrDataUrl] = await Promise.all([
